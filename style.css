@@ -19,6 +19,7 @@ img{max-width:100%;display:block}
 .site-header{
   position:sticky;top:0;z-index:50;
   background:rgba(255,255,255,.94);
+  -webkit-backdrop-filter:saturate(180%) blur(12px);
   backdrop-filter:saturate(180%) blur(12px);
   border-bottom:1px solid var(--line);
 }
